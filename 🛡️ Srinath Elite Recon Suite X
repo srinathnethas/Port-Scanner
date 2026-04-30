@@ -1,0 +1,79 @@
+# 🛡️ Srinath Elite Recon Suite X
+
+A powerful **Web Reconnaissance & OSINT Automation Tool** built using Flask.
+This tool performs deep scanning of web targets and provides detailed intelligence including infrastructure, DNS, SSL, ports, technologies, and risk scoring.
+
+---
+
+## 🚀 Features
+
+* 🔍 Multi-target asynchronous scanning
+* 🌐 Network intelligence (IP, ASN, ISP, Location)
+* 🧾 DNS Enumeration (A, MX, TXT, NS, CNAME)
+* 📜 WHOIS Lookup
+* 🔐 SSL/TLS Analysis
+* 🚪 Port Scanning (Top 1000 ports)
+* 🌎 Subdomain Discovery (CRT.sh + Bruteforce)
+* 🛡️ Security Headers Analysis
+* ⚠️ CVE Detection Hints (based on banners)
+* 🔑 Secret/API Key Detection (Regex-based)
+* 📂 Path Enumeration (robots.txt, admin, API, etc.)
+* 📊 Risk Scoring Engine
+* 📸 Dashboard UI with real-time results
+
+---
+
+## 🖥️ Tech Stack
+
+* Python (Flask)
+* SQLite (Flask-SQLAlchemy)
+* Requests, BeautifulSoup
+* DNS (dnspython)
+* WHOIS (python-whois)
+* Multithreading (concurrent.futures)
+
+---
+
+
+(Add your screenshots here after uploading)
+
+---
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/yourusername/recon-suite-x.git
+cd recon-suite-x
+pip install -r requirements.txt
+python app.py
+```
+
+Open in browser:
+
+```
+http://127.0.0.1:5000
+```
+
+---
+
+## 🔐 Security Notice
+
+Before running:
+
+* Do NOT use default credentials in production
+* Move secrets to environment variables
+* Use only for **authorized security testing**
+
+---
+
+## ⚠️ Disclaimer
+
+This tool is developed for **educational purposes only**.
+Do not use it against targets without proper authorization.
+
+---
+
+## 👨‍💻 Author
+
+**Vangari Srinath**
+Cybersecurity Enthusiast
